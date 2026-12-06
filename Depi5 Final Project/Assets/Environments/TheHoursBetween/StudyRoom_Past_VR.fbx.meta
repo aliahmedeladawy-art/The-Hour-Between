@@ -1,0 +1,460 @@
+fileFormatVersion: 2
+guid: 9c6801b7602aef041b05aa7e0d803a5e
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Aged Black Iron'
+    second: {fileID: 2100000, guid: e8806129a072ca34f959d2455a2db39b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Bean'
+    second: {fileID: 2100000, guid: 3453621ce13a8b84c8e57e92e664fead, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Bean_juice'
+    second: {fileID: 2100000, guid: b51b39c23b1102246a9949ac9880de2c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Book-1_Top_Bottom.001'
+    second: {fileID: 2100000, guid: 7c8d7bc66e2023a45b552a43798a0295, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Book-2_Top_Bottom'
+    second: {fileID: 2100000, guid: 8506d6073502ff64f9654b2fa3075061, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Book_Pages'
+    second: {fileID: 2100000, guid: abe5cc329fe38f84e987dd131333f638, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Book_Side'
+    second: {fileID: 2100000, guid: cd3b793c145c9744db9d4feff43c1e7b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Candelabra'
+    second: {fileID: 2100000, guid: 6be42be006b2ca142bcfa8c73dd01a89, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Candle'
+    second: {fileID: 2100000, guid: fe4d890d0f316d44298005646aa8fbe5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Copper Ore'
+    second: {fileID: 2100000, guid: 542fa152d8bc3ea4a9ab329cc85366b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Dust-covered floorboards'
+    second: {fileID: 2100000, guid: 07bf29f1073001d40bf9d7b4c436d78f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'FiredEgg2'
+    second: {fileID: 2100000, guid: be116953cc2fbfd419b5c15619964144, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Handle_material'
+    second: {fileID: 2100000, guid: 41b16061884cdf24486ba1dc0dd01ed6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Label.001'
+    second: {fileID: 2100000, guid: 7196093e66d2cf344bb9f24cb7f10c3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Material'
+    second: {fileID: 2100000, guid: 6c4bb3b309e25a242b3932b2ab86659a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Material.002'
+    second: {fileID: 2100000, guid: 846e93594d6c19946a8f783c34953fde, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Material.003'
+    second: {fileID: 2100000, guid: 5530cfd6ddfa22347b8293d0b2c7bca8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Material.004'
+    second: {fileID: 2100000, guid: 5d15726ad2a1d4148a1a1397988c10d2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Mushroom'
+    second: {fileID: 2100000, guid: 15a2183103504af47bbf7ca65b0a203d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Mushroom2'
+    second: {fileID: 2100000, guid: daff30793e2433845afc7654708d4456, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Mushroom3'
+    second: {fileID: 2100000, guid: 157d3ea58f4cf4443a0fc48ff56fc8af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Mushroom4'
+    second: {fileID: 2100000, guid: 6ea190ca05ef3b3418acd75fadab27f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Mushroom5'
+    second: {fileID: 2100000, guid: b35b92d77143c7a4ab7922a6cc46efe1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST PHOTO _ Charcoal Fireplace Marble'
+    second: {fileID: 2100000, guid: f90491eec57388d4fa3dce38a5a548f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST PHOTO _ Ivory Ceiling Plaster'
+    second: {fileID: 2100000, guid: 722f7460f2dd409498c479ef75e162a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST PHOTO _ Oil Portrait Atlas'
+    second: {fileID: 2100000, guid: a1cab452237e2a4488389e019501e3b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST PHOTO _ Persian Rug'
+    second: {fileID: 2100000, guid: 64f0eae328c6c2a4e9c8ef522cf60598, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST PHOTO _ Polished Dark Oak'
+    second: {fileID: 2100000, guid: 7e15e47b147cbec4db079ab27060316b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST PHOTO _ Winter Garden Through Window'
+    second: {fileID: 2100000, guid: 82aae1247e4073d409585897ccf4a859, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST _ Aged Brass Trim'
+    second: {fileID: 2100000, guid: e5f1bbb4be82cfd48a7a278ce83b0e1c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST _ Cabinet Dial Face'
+    second: {fileID: 2100000, guid: f46246a492ba12748bac85c269b86ec1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST _ Deep Teal Velvet Upholstery'
+    second: {fileID: 2100000, guid: e4b93d7b431bc5e46abbe94761c26076, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST _ Dial Plate Bronze'
+    second: {fileID: 2100000, guid: c8fb0377dfbe54340957be20ebbf2cd0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Paintings'
+    second: {fileID: 2100000, guid: 31094bc0322435f4eb461cf8e6856bb5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Porceline'
+    second: {fileID: 2100000, guid: 322b3ed262c134945900ca0900fe082f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Porceline_blue'
+    second: {fileID: 2100000, guid: 7f3e0eae7bc2d944ca2b57fefa2e6b29, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Sousage'
+    second: {fileID: 2100000, guid: 66eef653afb2a744cbdd91a5ec5186c9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Sousage_light'
+    second: {fileID: 2100000, guid: 775997e34047ab14c88b69066bea94b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Tomato'
+    second: {fileID: 2100000, guid: 7c7e69efd9d28514abc754f76b106b22, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Tomato2'
+    second: {fileID: 2100000, guid: 174d9e91eb77fd04084fc99faecd4f7d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Tomato_belt'
+    second: {fileID: 2100000, guid: 884bd23d99506b94f8f417864cebe6ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'blood_sous'
+    second: {fileID: 2100000, guid: 8cfc49ad1fea30d40855f3745b3d6f43, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'blood_sous_belt'
+    second: {fileID: 2100000, guid: 83afc7c972127804f8c1216d5ff58447, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'book-stacks'
+    second: {fileID: 2100000, guid: 28360d62a5fb38043b224234af831a85, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'book-stacks.001'
+    second: {fileID: 2100000, guid: 53dba43fc325cac4a8ccbd17f1afe3b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'hidden_material'
+    second: {fileID: 2100000, guid: a1e43cfb962ef7947a42ee1addc9d299, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'marble_bust_01'
+    second: {fileID: 2100000, guid: b6ddf7d581ea8d541b0df7fa40c1b50c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'plste01'
+    second: {fileID: 2100000, guid: c5ebb7b621d4ac04795fbf076a968e10, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'ratpig-sword-masks'
+    second: {fileID: 2100000, guid: 17253e037f9569c46ad79befac9b13d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'scantexture'
+    second: {fileID: 2100000, guid: 687fe408d8836754a9d08410f5e5675c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'tomato_juice'
+    second: {fileID: 2100000, guid: c2d7d068704ed034e9b9b69e1449541a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: '\u6750\u8D28.001'
+    second: {fileID: 2100000, guid: d55fa96d38738af43b02c79c9f3de23b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: '\u6750\u8D28.002'
+    second: {fileID: 2100000, guid: 3f85260d2aa57fd4db44002255ac1c98, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: '\u6750\u8D28.003'
+    second: {fileID: 2100000, guid: e12b6379ffc36f34aaf9e951cf686524, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: '\u6750\u8D28.004'
+    second: {fileID: 2100000, guid: f2bc345e84b3c1f40a924da6587c3622, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: '\u6750\u8D28.005'
+    second: {fileID: 2100000, guid: a551aea1a2b4b1e40beff8912224bad6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: '\u6750\u8D28.006'
+    second: {fileID: 2100000, guid: 3002172857ffe6c42891de6b060efd68, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: '\u6750\u8D28.007'
+    second: {fileID: 2100000, guid: 2c09f59cf2de3f7498339bf6fcafe4c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: '\u6750\u8D28.008'
+    second: {fileID: 2100000, guid: 0e6b6d16609a75f4aa98cd2391072efd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: '\u6750\u8D28.009'
+    second: {fileID: 2100000, guid: 8c2a33a2f5ae54f45b68e812e6a808b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: '\u6750\u8D28.010'
+    second: {fileID: 2100000, guid: 3845391353268834d87e58603dcc7cc6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST _ Bottle Part'
+    second: {fileID: 2100000, guid: b062786818a840c48003891bf9d8f72c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST _ Cork'
+    second: {fileID: 2100000, guid: 48b40a5963534a3aa9ecc30a3c133bdc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST _ Hammered Silver'
+    second: {fileID: 2100000, guid: fb6ffa815de644349f7593cbe6f1aeb5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Hammered Silver'
+    second: {fileID: 2100000, guid: fb6ffa815de644349f7593cbe6f1aeb5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'Old vintage floral pattern white cloth'
+    second: {fileID: 2100000, guid: 64f0eae328c6c2a4e9c8ef522cf60598, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST PHOTO _ Teal Damask Wallpaper'
+    second: {fileID: 2100000, guid: 2c45f5c8021b45929bfeed8df30edb45, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST _ Dark Olive Poison Glass'
+    second: {fileID: 2100000, guid: b062786818a840c48003891bf9d8f72c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST _ Bottle Parchment Band'
+    second: {fileID: 2100000, guid: 722f7460f2dd409498c479ef75e162a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 'PAST _ Parchment Puzzle Note'
+    second: {fileID: 2100000, guid: 722f7460f2dd409498c479ef75e162a0, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

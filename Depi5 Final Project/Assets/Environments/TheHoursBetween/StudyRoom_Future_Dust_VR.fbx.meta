@@ -1,0 +1,640 @@
+fileFormatVersion: 2
+guid: 0a204b64bf5cfd44cbbb7f5eb1178839
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Aged Black Iron
+    second: {fileID: 2100000, guid: e8806129a072ca34f959d2455a2db39b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Bean
+    second: {fileID: 2100000, guid: 3453621ce13a8b84c8e57e92e664fead, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Bean_juice
+    second: {fileID: 2100000, guid: b51b39c23b1102246a9949ac9880de2c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Book-1_Top_Bottom.001
+    second: {fileID: 2100000, guid: 7c8d7bc66e2023a45b552a43798a0295, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Book-2_Top_Bottom
+    second: {fileID: 2100000, guid: 8506d6073502ff64f9654b2fa3075061, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Book_Pages
+    second: {fileID: 2100000, guid: abe5cc329fe38f84e987dd131333f638, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Book_Side
+    second: {fileID: 2100000, guid: cd3b793c145c9744db9d4feff43c1e7b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Candelabra
+    second: {fileID: 2100000, guid: 6be42be006b2ca142bcfa8c73dd01a89, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Candle
+    second: {fileID: 2100000, guid: fe4d890d0f316d44298005646aa8fbe5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Copper Ore
+    second: {fileID: 2100000, guid: 542fa152d8bc3ea4a9ab329cc85366b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Dust-covered floorboards
+    second: {fileID: 2100000, guid: 07bf29f1073001d40bf9d7b4c436d78f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ FiredEgg2
+    second: {fileID: 2100000, guid: be116953cc2fbfd419b5c15619964144, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Handle_material
+    second: {fileID: 2100000, guid: 41b16061884cdf24486ba1dc0dd01ed6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Label.001
+    second: {fileID: 2100000, guid: 7196093e66d2cf344bb9f24cb7f10c3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Material
+    second: {fileID: 2100000, guid: 6c4bb3b309e25a242b3932b2ab86659a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Material.002
+    second: {fileID: 2100000, guid: 846e93594d6c19946a8f783c34953fde, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Material.003
+    second: {fileID: 2100000, guid: 5530cfd6ddfa22347b8293d0b2c7bca8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Material.004
+    second: {fileID: 2100000, guid: 5d15726ad2a1d4148a1a1397988c10d2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Mushroom
+    second: {fileID: 2100000, guid: 15a2183103504af47bbf7ca65b0a203d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Mushroom2
+    second: {fileID: 2100000, guid: daff30793e2433845afc7654708d4456, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Mushroom3
+    second: {fileID: 2100000, guid: 157d3ea58f4cf4443a0fc48ff56fc8af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Mushroom4
+    second: {fileID: 2100000, guid: 6ea190ca05ef3b3418acd75fadab27f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Mushroom5
+    second: {fileID: 2100000, guid: b35b92d77143c7a4ab7922a6cc46efe1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ PAST PHOTO _ Charcoal Fireplace Marble
+    second: {fileID: 2100000, guid: f90491eec57388d4fa3dce38a5a548f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ PAST PHOTO _ Ivory Ceiling Plaster
+    second: {fileID: 2100000, guid: 722f7460f2dd409498c479ef75e162a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ PAST PHOTO _ Oil Portrait Atlas
+    second: {fileID: 2100000, guid: a1cab452237e2a4488389e019501e3b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ PAST PHOTO _ Persian Rug
+    second: {fileID: 2100000, guid: 64f0eae328c6c2a4e9c8ef522cf60598, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ PAST PHOTO _ Polished Dark Oak
+    second: {fileID: 2100000, guid: 7e15e47b147cbec4db079ab27060316b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ PAST PHOTO _ Teal Damask Wallpaper
+    second: {fileID: 2100000, guid: 9932d376d74bac945a54c0e6f2619cbf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ PAST PHOTO _ Winter Garden Through Window
+    second: {fileID: 2100000, guid: 82aae1247e4073d409585897ccf4a859, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ PAST _ Aged Brass Trim
+    second: {fileID: 2100000, guid: e5f1bbb4be82cfd48a7a278ce83b0e1c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ PAST _ Cabinet Dial Face
+    second: {fileID: 2100000, guid: f46246a492ba12748bac85c269b86ec1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ PAST _ Deep Teal Velvet Upholstery
+    second: {fileID: 2100000, guid: e4b93d7b431bc5e46abbe94761c26076, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ PAST _ Dial Plate Bronze
+    second: {fileID: 2100000, guid: c8fb0377dfbe54340957be20ebbf2cd0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Paintings
+    second: {fileID: 2100000, guid: 31094bc0322435f4eb461cf8e6856bb5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Porceline
+    second: {fileID: 2100000, guid: 322b3ed262c134945900ca0900fe082f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Porceline_blue
+    second: {fileID: 2100000, guid: 7f3e0eae7bc2d944ca2b57fefa2e6b29, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Sousage
+    second: {fileID: 2100000, guid: 66eef653afb2a744cbdd91a5ec5186c9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Sousage_light
+    second: {fileID: 2100000, guid: 775997e34047ab14c88b69066bea94b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Tomato
+    second: {fileID: 2100000, guid: 7c7e69efd9d28514abc754f76b106b22, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Tomato2
+    second: {fileID: 2100000, guid: 174d9e91eb77fd04084fc99faecd4f7d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ Tomato_belt
+    second: {fileID: 2100000, guid: 884bd23d99506b94f8f417864cebe6ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ blood_sous
+    second: {fileID: 2100000, guid: 8cfc49ad1fea30d40855f3745b3d6f43, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ blood_sous_belt
+    second: {fileID: 2100000, guid: 83afc7c972127804f8c1216d5ff58447, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ book-stacks
+    second: {fileID: 2100000, guid: 28360d62a5fb38043b224234af831a85, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ book-stacks.001
+    second: {fileID: 2100000, guid: 53dba43fc325cac4a8ccbd17f1afe3b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ hidden_material
+    second: {fileID: 2100000, guid: a1e43cfb962ef7947a42ee1addc9d299, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ marble_bust_01
+    second: {fileID: 2100000, guid: b6ddf7d581ea8d541b0df7fa40c1b50c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ plste01
+    second: {fileID: 2100000, guid: c5ebb7b621d4ac04795fbf076a968e10, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ ratpig-sword-masks
+    second: {fileID: 2100000, guid: 17253e037f9569c46ad79befac9b13d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ scantexture
+    second: {fileID: 2100000, guid: 687fe408d8836754a9d08410f5e5675c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DECAY _ tomato_juice
+    second: {fileID: 2100000, guid: c2d7d068704ed034e9b9b69e1449541a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "DECAY _ \u6750\u8D28.001"
+    second: {fileID: 2100000, guid: d55fa96d38738af43b02c79c9f3de23b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "DECAY _ \u6750\u8D28.002"
+    second: {fileID: 2100000, guid: 3f85260d2aa57fd4db44002255ac1c98, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "DECAY _ \u6750\u8D28.003"
+    second: {fileID: 2100000, guid: e12b6379ffc36f34aaf9e951cf686524, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "DECAY _ \u6750\u8D28.004"
+    second: {fileID: 2100000, guid: f2bc345e84b3c1f40a924da6587c3622, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "DECAY _ \u6750\u8D28.005"
+    second: {fileID: 2100000, guid: a551aea1a2b4b1e40beff8912224bad6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "DECAY _ \u6750\u8D28.006"
+    second: {fileID: 2100000, guid: 3002172857ffe6c42891de6b060efd68, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "DECAY _ \u6750\u8D28.007"
+    second: {fileID: 2100000, guid: 2c09f59cf2de3f7498339bf6fcafe4c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "DECAY _ \u6750\u8D28.008"
+    second: {fileID: 2100000, guid: 0e6b6d16609a75f4aa98cd2391072efd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "DECAY _ \u6750\u8D28.009"
+    second: {fileID: 2100000, guid: 8c2a33a2f5ae54f45b68e812e6a808b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "DECAY _ \u6750\u8D28.010"
+    second: {fileID: 2100000, guid: 3845391353268834d87e58603dcc7cc6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FUTURE _ Dry crumbled plaster
+    second: {fileID: 2100000, guid: 2875dd90b3608f443a5f0fcfa42b88ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FUTURE _ Dusty natural aged bone
+    second: {fileID: 2100000, guid: 21150b2faa798c74db921c96d20f8123, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Copper Ore_BaseColor
+    second: {fileID: 2800000, guid: e2a275b2f50296f47a968bf343e870e0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Copper Ore_Metallic
+    second: {fileID: 2800000, guid: 82a07ff2a64cce443be9751983cb7f2c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Copper Ore_Roughness
+    second: {fileID: 2800000, guid: c7ff57288acff91449e763d39be440c4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Hammered Silver_Alpha
+    second: {fileID: 2800000, guid: b8573c6a4406e974b8dc49af7344a812, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Hammered Silver_BaseColor
+    second: {fileID: 2800000, guid: 1ab0572f0b5175945b4e9f2350c1ef4a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Hammered Silver_Emissive
+    second: {fileID: 2800000, guid: 3846a41958072974b98bcf916dca288f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Hammered Silver_Metallic
+    second: {fileID: 2800000, guid: cf6001e0dc20843488f912931a3b3388, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Hammered Silver_Roughness
+    second: {fileID: 2800000, guid: 5e9d55e406f448b4d9c144d6a2146cef, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Peeling_Damask_Albedo
+    second: {fileID: 2800000, guid: cc038c900f6274e45ba5ae71ce4b46e9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Sauteed-Mushrooms-2
+    second: {fileID: 2800000, guid: d5c12365651f9914e85d6b40e4a5611b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bread_basecolor
+    second: {fileID: 2800000, guid: b2845df30c1c4a24eb6582414696db72, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: exec-a2eb69c8-045c-4ea7-95e7-171145c2dfc5
+    second: {fileID: 2800000, guid: b293301f33ffe9a4ab27a614662af828, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: exec-c5bfeeae-1baf-4fd8-ac9d-aa78c8397da7
+    second: {fileID: 2800000, guid: 021ca27c3c33ab14bbb2375e8ab05b5c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: exec-efc6a7d5-57ef-4805-8936-e917e6e0fcf7
+    second: {fileID: 2800000, guid: b5aec717de56fe44d89e5be1817aae1d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: exec-faf9291e-2b7a-405a-b577-b396fadd4a2e
+    second: {fileID: 2800000, guid: 94d0ce4eb7591244db0e11ef4055a935, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ntat8br4vq311
+    second: {fileID: 2800000, guid: 114f74852f93ea24693adb9d90766110, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: tomatoes
+    second: {fileID: 2800000, guid: 37cdc9b9e3cd0164b8b17855bd126ca8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_BaseColor.1001
+    second: {fileID: 2800000, guid: c3dce67e9a2af6845bcb431548931c16, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_BaseColor.1002
+    second: {fileID: 2800000, guid: 3d25d77a26f29e943b46c0e7f11583a8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_BaseColor.1003
+    second: {fileID: 2800000, guid: c8529c15cb31b544090766bc14c92910, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_BaseColor.1004
+    second: {fileID: 2800000, guid: b950075197cdd5c4589dcf6da0f1bffe, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_BaseColor.1005
+    second: {fileID: 2800000, guid: e1d276bc7ed6a9e42a7e47d486d8aca4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_BaseColor.1006
+    second: {fileID: 2800000, guid: cd64b866a4f54ed458faa4868343d60f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_BaseColor.1007
+    second: {fileID: 2800000, guid: 43b894a071a09334981142f51343e612, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_BaseColor.1008
+    second: {fileID: 2800000, guid: 7deca1ea140426a4b929dcd5b15e033b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_BaseColor.1009
+    second: {fileID: 2800000, guid: d59fcfae936c5c54085b3b7b52137137, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_BaseColor.1010
+    second: {fileID: 2800000, guid: a54ded95917389740ba1b3b75ec7df7a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Metallic.1002
+    second: {fileID: 2800000, guid: 1bb4f13184ffbde47b73012c7e70342d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Metallic.1003
+    second: {fileID: 2800000, guid: 0f626d0fec0496f4e8a3003648b8252e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Metallic.1004
+    second: {fileID: 2800000, guid: 679a5643f93b79b409ce75b183cf899a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Metallic.1005
+    second: {fileID: 2800000, guid: 1e2dfbf13b18db8448d6cdada4985981, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Metallic.1006
+    second: {fileID: 2800000, guid: b355be00357b4824a8ace8dde2563b52, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Roughness.1001
+    second: {fileID: 2800000, guid: 47297f0997f8ae441b93413890d3417e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Roughness.1002
+    second: {fileID: 2800000, guid: a3803b8daec703f4ab17efc79bb4be62, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Roughness.1003
+    second: {fileID: 2800000, guid: cc6e4dd8c19f8fc4d996537b355bff0d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Roughness.1004
+    second: {fileID: 2800000, guid: 4674350d8dede444d8d7c14e21610532, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Roughness.1005
+    second: {fileID: 2800000, guid: 6d6392718825ea84ba5c920a6b1b1067, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Roughness.1006
+    second: {fileID: 2800000, guid: 88da7af8e48480a4685923c5ced295d9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Roughness.1007
+    second: {fileID: 2800000, guid: f0db632531dd29549bd4c1ed5481831a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Roughness.1008
+    second: {fileID: 2800000, guid: 78f594d1c6ab4cb4ab45b9dec8073543, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Roughness.1009
+    second: {fileID: 2800000, guid: 9392dc8b6620b9641a43b730be13717a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: zhu_Roughness.1010
+    second: {fileID: 2800000, guid: 8ba268c8843668f488f3f4d4a08be735, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
