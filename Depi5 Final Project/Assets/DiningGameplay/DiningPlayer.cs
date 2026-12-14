@@ -27,32 +27,22 @@ namespace HoursBetween
         DiningPickup held;
         public bool Holding(DiningPickup item) => held == item;
         float yaw, pitch;
-        bool startedXR;
+
 
         public void Initialize()
         {
             yaw = desktop.transform.eulerAngles.y;
             pitch = laptopLookDown;
             desktop.transform.rotation = Quaternion.Euler(pitch, yaw, 0);
-            if (Application.isEditor && useVRInEditor)
+            // Unity owns the XR session so it survives a room change.
+            var settings = XRGeneralSettings.Instance;
+            bool vr = settings && settings.Manager && settings.Manager.activeLoader;
+            if (Application.isEditor && !useVRInEditor)
             {
-                desktop.GetComponent<AudioListener>().enabled = false;
-                StartCoroutine(StartHeadset());
+                desktop.stereoTargetEye = StereoTargetEyeMask.None;
+                vr = false;
             }
-            else SetMode(!Application.isEditor && XRGeneralSettings.Instance.Manager.activeLoader);
-        }
-
-        IEnumerator StartHeadset()
-        {
-            var manager = XRGeneralSettings.Instance.Manager;
-            if (!manager.activeLoader) yield return manager.InitializeLoader();
-            if (manager.activeLoader)
-            {
-                manager.StartSubsystems();
-                startedXR = true;
-            }
-            else Debug.LogWarning("XR unavailable. Using mouse and keyboard.");
-            SetMode(manager.activeLoader);
+            SetMode(vr);
         }
 
         void SetMode(bool vr)
@@ -71,14 +61,6 @@ namespace HoursBetween
             var facing = Quaternion.Euler(0, yaw, 0);
             locomotor.HandleLocomotionEvent(new LocomotionEvent(GetInstanceID(), facing,
                 LocomotionEvent.RotationType.Absolute));
-        }
-
-        void OnDestroy()
-        {
-            if (!startedXR) return;
-            var manager = XRGeneralSettings.Instance.Manager;
-            manager.StopSubsystems();
-            manager.DeinitializeLoader();
         }
 
         public void Tick(bool busy)
